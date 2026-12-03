@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infographic · Give your agent the numbers and the story, get an infographic for print and social media.</title>
+<meta name="description" content="Give your agent the numbers and the story, get an infographic for print and social media. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/infographic-md/">
+<meta name="theme-color" content="#f3f6fb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Infographic">
+<meta property="og:description" content="Give your agent the numbers and the story, get an infographic for print and social media.">
+<meta property="og:url" content="https://isatimur.github.io/infographic-md/">
+<meta property="og:image" content="https://isatimur.github.io/infographic-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Infographic: three example infographics beside the line: give your agent the numbers and the story.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="infographic-md home"><i aria-hidden="true"><b></b><b></b><b></b></i>infographic-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/infographic-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Open-source agent skill</p>
+        <h1>Give your agent the numbers and the <em>story.</em></h1>
+        <p class="lede">Get an infographic for print and social media. Your agent writes a small JSON file, checks it and renders a page you can share as PNG, PDF or web.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/infographic-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/infographic-md</code></p>
+      </div>
+      <div class="wall">
+        <a href="examples/river-cleanup.html"><img src="shots/river-cleanup.jpg" width="1080" height="1920" alt="A story-format infographic in the warm theme: a marigold header, two big numbers, an icon row, a bar chart of litter by type and a list of places"></a>
+        <a href="examples/bike-commute.html"><img src="shots/bike-commute.jpg" width="1080" height="1350" alt="A feed post in the bold theme: lime figures on a near-black grid, a line chart of daily bike trips and a two-bar comparison"></a>
+        <a href="examples/water-use.html"><img src="shots/water-use.jpg" width="816" height="1056" alt="A US Letter page in the Swiss theme: a large black figure, horizontal bars and a comparison, with one vermilion accent"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheetband" aria-labelledby="honest-title">
+    <div class="wrap">
+      <p class="kicker">Honest by design</p>
+      <h2 id="honest-title">The charts tell the truth.</h2>
+      <p class="section-lede">A pretty chart that misleads is worse than no chart. The engine keeps three promises, and the tests check them.</p>
+      <ul class="rules">
+        <li><b>Zero baselines.</b><p>Bars and columns start at zero. Their lengths stay in proportion to the numbers.</p></li>
+        <li><b>Never invents.</b><p>The engine draws your numbers and does not round, estimate or fill gaps. Numbers must be JSON numbers.</p></li>
+        <li><b>Always a source.</b><p>A page with numbers needs a source line, or a flag that the data is your own. Otherwise it does not validate.</p></li>
+      </ul>
+      <div class="mini" role="img" aria-label="Three bars drawn from zero: June 4,560, December 3,230 and February 2,980 loans. The bar lengths are in proportion. Fictional data.">
+        <div><span>Jun</span><span class="bar" style="width:91.2%"></span><b>4,560</b></div>
+        <div><span>Dec</span><span class="bar" style="width:64.6%"></span><b>3,230</b></div>
+        <div><span>Feb</span><span class="bar" style="width:59.6%"></span><b>2,980</b></div>
+      </div>
+      <p class="note">Fictional loans, from the library example. Each bar is its value divided by 5,000.</p>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2 id="how-title">Three steps, no design tool.</h2>
+      <div class="how">
+        <div class="step">
+          <p class="n" aria-hidden="true">1</p>
+          <h3>Tell your agent the story</h3>
+          <p>Say what the numbers are, where they come from and where the page will go. The agent asks for anything missing.</p>
+          <pre>Make a feed post: 46,210 books
+borrowed in 2025, loans by month.
+Source: our annual report.</pre>
+        </div>
+        <div class="step">
+          <p class="n" aria-hidden="true">2</p>
+          <h3>It writes and checks the JSON</h3>
+          <p>Big numbers, charts, icon rows and timelines go into one small file. The checker lists every problem.</p>
+          <pre>{ "type": "bar",
+  "title": "Loans by branch",
+  "data": [
+    { "label": "Main",
+      "value": 31200 } ] }</pre>
+        </div>
+        <div class="step">
+          <p class="n" aria-hidden="true">3</p>
+          <h3>You pick a theme and share</h3>
+          <p>See three themes side by side. Then export a PNG for social media, a PDF for print, or publish the web page.</p>
+          <pre>infographic-md png page.html
+  --out post.png --scale 2</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="sheetband" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="kicker">Five themes</p>
+      <h2 id="themes-title">Each one has its own voice.</h2>
+      <p class="section-lede">Every image here is real output from the engine, with fictional data. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/library-year.html"><img src="shots/library-year.jpg" width="1080" height="3000" loading="lazy" alt="Editorial theme: a serif headline, a red tag on the top edge, three blue figures, a column chart, a donut and a timeline"></a>
+          <figcaption><b>editorial</b>Newsroom data desk. Serif headline, red tag, heavy rules.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/river-cleanup.html"><img src="shots/river-cleanup.jpg" width="1080" height="1920" loading="lazy" alt="Warm theme: a marigold header with round shapes, rounded figure cards and round bars"></a>
+          <figcaption><b>warm</b>NGO annual report. Round shapes, friendly colour.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/bike-commute.html"><img src="shots/bike-commute.jpg" width="1080" height="1350" loading="lazy" alt="Bold theme: capital headline, lime monospace figures and a line chart on a faint grid"></a>
+          <figcaption><b>bold</b>Tech poster. Near-black, acid lime, monospace figures.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/school-travel.html"><img src="shots/school-travel.jpg" width="794" height="1123" loading="lazy" alt="Isotype theme: a framed sheet, capital headline and rows of blue icons filled in for five, three and two of ten"></a>
+          <figcaption><b>isotype</b>Retro picture statistics. Flat red, blue and yellow.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/water-use.html"><img src="shots/water-use.jpg" width="816" height="1056" loading="lazy" alt="Swiss theme: tight black headline flush left, hairline rules and a vermilion accent"></a>
+          <figcaption><b>swiss</b>Minimal grid. One accent, hairlines, white space.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="formats-title">
+    <div class="wrap">
+      <p class="kicker">Every size</p>
+      <h2 id="formats-title">One layout, seven formats.</h2>
+      <p class="section-lede">The same JSON fits a feed post, a story, a long scroll post, a poster or a web page. The text shrinks to fit and never spills off the page.</p>
+      <ul class="formats">
+        <li><b>feed</b>1080 x 1350</li>
+        <li><b>story</b>1080 x 1920</li>
+        <li><b>long</b>1080 x 3000</li>
+        <li><b>a4</b>210 x 297 mm</li>
+        <li><b>a3</b>297 x 420 mm</li>
+        <li><b>letter</b>8.5 x 11 in</li>
+        <li><b>web</b>responsive, with data tables</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="examples" class="sheetband" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="kicker">Examples</p>
+      <h2 id="examples-title">Six pages, all fictional.</h2>
+      <p class="section-lede">Invented towns, trusts and households. The numbers are made up and each page says so. Each one also has a web version with the text and data tables.</p>
+      <ul class="examples">
+        <li><h3>A year at Northgate Library</h3><p>Editorial · 1080 x 3000 · English</p><p class="links"><a href="examples/library-year.html">Graphic</a><a href="examples/library-year-web.html">Web version</a></p></li>
+        <li><h3>One weekend, one river</h3><p>Warm · 1080 x 1920 · English</p><p class="links"><a href="examples/river-cleanup.html">Graphic</a><a href="examples/river-cleanup-web.html">Web version</a></p></li>
+        <li><h3>Fenwick is getting on its bike</h3><p>Bold · 1080 x 1350 · English</p><p class="links"><a href="examples/bike-commute.html">Graphic</a><a href="examples/bike-commute-web.html">Web version</a></p></li>
+        <li><h3>How Alder Hill gets to school</h3><p>Isotype · A4 · English</p><p class="links"><a href="examples/school-travel.html">Graphic</a><a href="examples/school-travel-web.html">Web version</a></p></li>
+        <li><h3>Where our water goes</h3><p>Swiss · US Letter · own data</p><p class="links"><a href="examples/water-use.html">Graphic</a><a href="examples/water-use-web.html">Web version</a></p></li>
+        <li><h3>Bicicletas em Vale Verde</h3><p>Editorial · A3 · Portuguese</p><p class="links"><a href="examples/ciclovia-vale-verde.html">Graphic</a><a href="examples/ciclovia-vale-verde-web.html">Web version</a></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="kicker">Install</p>
+      <h2 id="install-title">Pick the way you work.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/infographic-md
+/plugin install infographic-md@infographic-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/infographic-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/infographic-md render infographic.json --out infographic.html</code></pre>
+        </div>
+      </div>
+      <p class="note" style="color:var(--muted)">Node 20 or newer. Nothing else to install. PNG and PDF export use Playwright when it is there.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <a class="wordmark" href="./"><i aria-hidden="true"><b></b><b></b><b></b></i>infographic-md</a>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/infographic-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

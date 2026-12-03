@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Infographic social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&amp;family=DM+Sans:wght@500;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background-color: #f3f6fb; background-image: linear-gradient(#dfe6f1 1px, transparent 1px), linear-gradient(90deg, #dfe6f1 1px, transparent 1px); background-size: 40px 40px; color: #0c1626; font-family: "DM Sans", system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 500 24px/1 "DM Mono", ui-monospace, monospace; color: #ff4a1c; letter-spacing: .04em; }
+  h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 112px; line-height: .94; letter-spacing: -.025em; }
+  h1 em { color: #ff4a1c; }
+  p { font-size: 29px; line-height: 1.32; color: #4a5870; max-width: 580px; }
+  .tags { font: 500 19px/1 "DM Mono", ui-monospace, monospace; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { border: 2px solid #0c1626; padding: 8px 12px; background: #fff; }
+  .card { position: absolute; width: 270px; box-shadow: 0 2px 4px rgba(12,22,38,.12), 0 26px 50px rgba(12,22,38,.28); border: 1px solid #c9d3e3; background: #fff; }
+  .a { right: 410px; top: 70px; transform: rotate(-3deg); width: 240px; }
+  .b { right: 190px; top: 28px; transform: rotate(2deg); width: 270px; }
+  .c { right: 22px; top: 120px; transform: rotate(-1.5deg); width: 220px; }
+  .rule { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #0c1626; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">infographic-md</div>
+    <h1>Numbers in, <em>story</em> out.</h1>
+    <p>Give your agent the numbers and the story, get an infographic for print and social media.</p>
+    <div class="tags"><span>agent skill</span><span>PNG · PDF · web</span><span>MIT</span></div>
+  </div>
+  <img class="card a" src="../../site/shots/bike-commute.jpg" alt="">
+  <img class="card b" src="../../site/shots/river-cleanup.jpg" alt="">
+  <img class="card c" src="../../site/shots/water-use.jpg" alt="">
+  <div class="rule"></div>
+</body>
+</html>

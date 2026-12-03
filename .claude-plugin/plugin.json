@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "infographic-md",
+  "displayName": "Infographic",
+  "version": "0.1.0",
+  "description": "Give your agent the numbers and the story, get an infographic for print and social media. Charts, icon rows and timelines in five themes, with PNG and PDF export. Install: /plugin marketplace add isatimur/infographic-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/infographic-md/",
+  "repository": "https://github.com/isatimur/infographic-md",
+  "license": "MIT",
+  "keywords": ["infographic", "charts", "data-visualization", "png", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

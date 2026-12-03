@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/infographic-md.schema.json",
+  "title": "A year at Northgate Library",
+  "kicker": "Annual snapshot · fictional",
+  "subtitle": "What a small town borrowed, joined and celebrated in 2025.",
+  "source": "Fictional data, invented for this example. Northgate does not exist.",
+  "footer": "Northgate Library · example.com/northgate",
+  "theme": "editorial",
+  "format": "long",
+  "lang": "en",
+  "blocks": [
+    { "type": "bigNumber", "value": 46210, "label": "books borrowed" },
+    { "type": "bigNumber", "value": 6300, "label": "active members" },
+    { "type": "bigNumber", "value": 312, "label": "events held" },
+    {
+      "type": "column",
+      "title": "Loans per month",
+      "data": [
+        { "label": "Jan", "value": 3120 },
+        { "label": "Feb", "value": 2980 },
+        { "label": "Mar", "value": 3450 },
+        { "label": "Apr", "value": 3890 },
+        { "label": "May", "value": 4120 },
+        { "label": "Jun", "value": 4560 },
+        { "label": "Jul", "value": 4010 },
+        { "label": "Aug", "value": 3680 },
+        { "label": "Sep", "value": 4390 },
+        { "label": "Oct", "value": 4510 },
+        { "label": "Nov", "value": 4270 },
+        { "label": "Dec", "value": 3230 }
+      ]
+    },
+    {
+      "type": "donut",
+      "title": "Members by age",
+      "data": [
+        { "label": "Under 12", "value": 1480 },
+        { "label": "12 to 17", "value": 910 },
+        { "label": "18 to 39", "value": 1620 },
+        { "label": "40 to 64", "value": 1390 },
+        { "label": "65 and over", "value": 900 }
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "The year in four steps",
+      "steps": [
+        { "when": "March", "title": "Children's corner opens", "text": "New low shelves and a reading rug." },
+        { "when": "June", "title": "Summer reading challenge starts" },
+        { "when": "September", "title": "Evening hours extended" },
+        { "when": "November", "title": "Book swap weekend", "text": "Bring one, take one." }
+      ]
+    }
+  ]
+}

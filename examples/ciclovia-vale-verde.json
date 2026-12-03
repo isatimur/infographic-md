@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/infographic-md.schema.json",
+  "title": "Bicicletas em Vale Verde",
+  "kicker": "Cidade fictícia · dados inventados",
+  "subtitle": "Quantas pessoas pedalam, e por onde.",
+  "source": "Dados fictícios, inventados para este exemplo. Vale Verde não existe.",
+  "footer": "Câmara de Vale Verde · example.pt/ciclovias",
+  "theme": "editorial",
+  "format": "a3",
+  "lang": "pt-PT",
+  "blocks": [
+    { "type": "bigNumber", "value": 12480, "label": "viagens de bicicleta por dia" },
+    { "type": "bigNumber", "value": 14.5, "format": "percent", "label": "das deslocações diárias" },
+    {
+      "type": "bar",
+      "title": "Viagens por bairro",
+      "data": [
+        { "label": "Centro", "value": 4120 },
+        { "label": "Ribeira", "value": 3350 },
+        { "label": "Monte Alto", "value": 2310 },
+        { "label": "Praia Nova", "value": 1760 },
+        { "label": "Quinta do Sol", "value": 940 }
+      ]
+    },
+    {
+      "type": "locations",
+      "title": "Ciclovias abertas",
+      "unit": "km",
+      "items": [
+        { "name": "Ciclovia do Rio", "detail": "Da ponte velha ao mercado", "value": 6.2 },
+        { "name": "Ciclovia da Praia", "detail": "Praia Nova até ao farol", "value": 3.8 },
+        { "name": "Anel do Centro", "detail": "À volta da praça", "value": 2.4 }
+      ]
+    }
+  ]
+}

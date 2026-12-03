@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://isatimur.github.io/infographic-md/schema/infographic-md.schema.json",
+  "title": "Infographic",
+  "description": "One infographic: a title, optional subtitle, a source line and a list of blocks. The engine also requires a source line (or ownData true) whenever a block shows numbers.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "blocks"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "subtitle": { "type": "string", "maxLength": 240 },
+    "kicker": { "type": "string", "maxLength": 40 },
+    "source": { "type": "string", "maxLength": 240, "description": "Where the numbers come from. Required whenever numbers appear, unless ownData is true." },
+    "ownData": { "type": "boolean", "description": "True when the numbers are the author's own data and there is no outside source." },
+    "footer": { "type": "string", "maxLength": 120 },
+    "theme": { "type": "string", "enum": ["editorial", "warm", "bold", "isotype", "swiss"] },
+    "format": { "type": "string", "enum": ["long", "feed", "story", "a3", "a4", "letter", "web"] },
+    "lang": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "description": "BCP 47 tag. Sets text direction and the number format." },
+    "blocks": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": {
+        "oneOf": [
+          { "$ref": "#/$defs/bigNumber" },
+          { "$ref": "#/$defs/comparison" },
+          { "$ref": "#/$defs/isotype" },
+          { "$ref": "#/$defs/bar" },
+          { "$ref": "#/$defs/column" },
+          { "$ref": "#/$defs/donut" },
+          { "$ref": "#/$defs/line" },
+          { "$ref": "#/$defs/timeline" },
+          { "$ref": "#/$defs/locations" },
+          { "$ref": "#/$defs/quote" },
+          { "$ref": "#/$defs/callout" },
+          { "$ref": "#/$defs/text" }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "numberOptions": {
+      "type": "object",
+      "properties": {
+        "format": { "type": "string", "enum": ["number", "compact", "percent", "currency"] },
+        "decimals": { "type": "integer", "minimum": 0, "maximum": 4 },
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+        "unit": { "type": "string", "maxLength": 12 }
+      }
+    },
+    "point": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "value"],
+      "properties": { "label": { "type": "string", "minLength": 1, "maxLength": 48 }, "value": { "type": "number" } }
+    },
+    "bigNumber": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "value", "label"],
+      "properties": {
+        "type": { "const": "bigNumber" },
+        "value": { "type": "number" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "note": { "type": "string", "maxLength": 160 },
+        "format": { "$ref": "#/$defs/numberOptions/properties/format" },
+        "decimals": { "$ref": "#/$defs/numberOptions/properties/decimals" },
+        "currency": { "$ref": "#/$defs/numberOptions/properties/currency" },
+        "unit": { "$ref": "#/$defs/numberOptions/properties/unit" }
+      }
+    },
+    "comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "items"],
+      "properties": {
+        "type": { "const": "comparison" },
+        "title": { "type": "string", "maxLength": 80 },
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "value"],
+            "properties": {
+              "label": { "type": "string", "minLength": 1, "maxLength": 48 },
+              "value": { "type": "number", "minimum": 0 },
+              "note": { "type": "string", "maxLength": 160 }
+            }
+          }
+        },
+        "format": { "$ref": "#/$defs/numberOptions/properties/format" },
+        "decimals": { "$ref": "#/$defs/numberOptions/properties/decimals" },
+        "currency": { "$ref": "#/$defs/numberOptions/properties/currency" },
+        "unit": { "$ref": "#/$defs/numberOptions/properties/unit" }
+      }
+    },
+    "isotype": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "n", "of", "icon", "label"],
+      "properties": {
+        "type": { "const": "isotype" },
+        "title": { "type": "string", "maxLength": 80 },
+        "n": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "of": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "icon": { "type": "string", "enum": ["person", "home", "tree", "drop", "bolt", "book", "heart", "leaf", "coin", "star", "bus", "sun", "bike"] },
+        "label": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "note": { "type": "string", "maxLength": 160 }
+      }
+    },
+    "bar": { "$ref": "#/$defs/chart-bar" },
+    "column": { "$ref": "#/$defs/chart-column" },
+    "donut": { "$ref": "#/$defs/chart-donut" },
+    "line": { "$ref": "#/$defs/chart-line" },
+    "chart-bar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "title", "data"],
+      "properties": {
+        "type": { "const": "bar" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "data": { "type": "array", "minItems": 1, "maxItems": 12, "items": { "$ref": "#/$defs/point" } },
+        "note": { "type": "string", "maxLength": 160 },
+        "format": { "$ref": "#/$defs/numberOptions/properties/format" },
+        "decimals": { "$ref": "#/$defs/numberOptions/properties/decimals" },
+        "currency": { "$ref": "#/$defs/numberOptions/properties/currency" },
+        "unit": { "$ref": "#/$defs/numberOptions/properties/unit" }
+      }
+    },
+    "chart-column": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "title", "data"],
+      "properties": {
+        "type": { "const": "column" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "data": { "type": "array", "minItems": 1, "maxItems": 12, "items": { "$ref": "#/$defs/point" } },
+        "note": { "type": "string", "maxLength": 160 },
+        "format": { "$ref": "#/$defs/numberOptions/properties/format" },
+        "decimals": { "$ref": "#/$defs/numberOptions/properties/decimals" },
+        "currency": { "$ref": "#/$defs/numberOptions/properties/currency" },
+        "unit": { "$ref": "#/$defs/numberOptions/properties/unit" }
+      }
+    },
+    "chart-donut": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "title", "data"],
+      "properties": {
+        "type": { "const": "donut" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "data": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "value"],
+            "properties": { "label": { "type": "string", "minLength": 1, "maxLength": 48 }, "value": { "type": "number", "minimum": 0 } }
+          }
+        },
+        "showTotal": { "type": "boolean" },
+        "note": { "type": "string", "maxLength": 160 },
+        "format": { "$ref": "#/$defs/numberOptions/properties/format" },
+        "decimals": { "$ref": "#/$defs/numberOptions/properties/decimals" },
+        "currency": { "$ref": "#/$defs/numberOptions/properties/currency" },
+        "unit": { "$ref": "#/$defs/numberOptions/properties/unit" }
+      }
+    },
+    "chart-line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "title", "data"],
+      "properties": {
+        "type": { "const": "line" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "data": { "type": "array", "minItems": 2, "maxItems": 24, "items": { "$ref": "#/$defs/point" } },
+        "yMin": { "type": "number", "description": "Start the value axis here instead of at zero. Must be at or below the lowest value; the page says so." },
+        "note": { "type": "string", "maxLength": 160 },
+        "format": { "$ref": "#/$defs/numberOptions/properties/format" },
+        "decimals": { "$ref": "#/$defs/numberOptions/properties/decimals" },
+        "currency": { "$ref": "#/$defs/numberOptions/properties/currency" },
+        "unit": { "$ref": "#/$defs/numberOptions/properties/unit" }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "steps"],
+      "properties": {
+        "type": { "const": "timeline" },
+        "title": { "type": "string", "maxLength": 80 },
+        "steps": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title"],
+            "properties": {
+              "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+              "text": { "type": "string", "maxLength": 200 },
+              "when": { "type": "string", "maxLength": 40 }
+            }
+          }
+        }
+      }
+    },
+    "locations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "items"],
+      "properties": {
+        "type": { "const": "locations" },
+        "title": { "type": "string", "maxLength": 80 },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+              "detail": { "type": "string", "maxLength": 160 },
+              "value": { "type": "number" }
+            }
+          }
+        },
+        "format": { "$ref": "#/$defs/numberOptions/properties/format" },
+        "decimals": { "$ref": "#/$defs/numberOptions/properties/decimals" },
+        "currency": { "$ref": "#/$defs/numberOptions/properties/currency" },
+        "unit": { "$ref": "#/$defs/numberOptions/properties/unit" }
+      }
+    },
+    "quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "text"],
+      "properties": {
+        "type": { "const": "quote" },
+        "text": { "type": "string", "minLength": 1, "maxLength": 420 },
+        "by": { "type": "string", "maxLength": 80 },
+        "role": { "type": "string", "maxLength": 80 }
+      }
+    },
+    "callout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "text"],
+      "properties": {
+        "type": { "const": "callout" },
+        "title": { "type": "string", "maxLength": 80 },
+        "text": { "type": "string", "minLength": 1, "maxLength": 420 }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "text"],
+      "properties": {
+        "type": { "const": "text" },
+        "title": { "type": "string", "maxLength": 80 },
+        "text": { "type": "string", "minLength": 1, "maxLength": 420 }
+      }
+    }
+  }
+}

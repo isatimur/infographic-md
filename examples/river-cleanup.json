@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/infographic-md.schema.json",
+  "title": "One weekend, one river",
+  "kicker": "Tern River Trust · fictional",
+  "subtitle": "What 214 volunteers took out of the water.",
+  "source": "Fictional data, invented for this example. The Tern River Trust does not exist.",
+  "footer": "Join the next clean-up: example.org/tern",
+  "theme": "warm",
+  "format": "story",
+  "lang": "en",
+  "blocks": [
+    { "type": "bigNumber", "value": 214, "label": "volunteers" },
+    { "type": "bigNumber", "value": 1.8, "unit": "t", "label": "of litter collected" },
+    { "type": "isotype", "n": 7, "of": 10, "icon": "person", "label": "volunteers had joined a clean-up before" },
+    {
+      "type": "bar",
+      "title": "Litter by type",
+      "unit": "kg",
+      "data": [
+        { "label": "Packaging", "value": 538 },
+        { "label": "Plastic bottles", "value": 412 },
+        { "label": "Glass", "value": 355 },
+        { "label": "Cans", "value": 168 },
+        { "label": "Fishing line", "value": 61 },
+        { "label": "Other", "value": 266 }
+      ]
+    },
+    {
+      "type": "locations",
+      "title": "Where we cleaned",
+      "unit": "kg",
+      "items": [
+        { "name": "Mill Bridge", "detail": "Bridge to the weir", "value": 620 },
+        { "name": "Old Ford", "detail": "Both banks", "value": 410 },
+        { "name": "Heron Meadow", "detail": "Reeds and the east path", "value": 770 }
+      ]
+    },
+    { "type": "callout", "text": "Next clean-up: the first Saturday in May. Meet at the Mill Bridge car park at 9:00. Gloves provided." }
+  ]
+}

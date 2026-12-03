@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where our water goes</title>
+<meta name="description" content="A home of four, measured for one year.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+@page{size:215.9mm 279.4mm;margin:0}
+:root{--page-w:215.9mm;--page-h:279.4mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d7d9de;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#14161a;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 16px 64px}
+.ig-skip{position:absolute;left:12px;top:-60px;background:#14161a;color:#fff;padding:10px 16px;border-radius:6px;z-index:10;font:600 15px system-ui,sans-serif}
+.ig-skip:focus{top:12px;outline:3px solid #ffbf47}
+.ig{--s:1;--p:calc(var(--k)*var(--s)*1px);position:relative;flex:none;width:var(--w);height:var(--h);display:flex;flex-direction:column;overflow:hidden;background:var(--bg);color:var(--ink);
+  font-family:var(--f-text);font-size:calc(30*var(--p));line-height:1.35;padding:calc(var(--pad)*var(--k)*1px);overflow-wrap:anywhere;font-variant-numeric:tabular-nums;box-shadow:0 2px 6px rgba(0,0,0,.1),0 22px 54px rgba(0,0,0,.2)}
+.ig.fmt-web{--k:.7037;width:min(760px,100%);height:auto;overflow:visible}
+.ig-head{flex:none;margin-bottom:calc(40*var(--p))}
+.ig-kicker{font-size:calc(24*var(--p));letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:calc(18*var(--p))}
+.ig-title{font-family:var(--f-display);font-size:calc(var(--t-size)*var(--p));line-height:1.04;font-weight:var(--t-weight,800);letter-spacing:var(--t-track,-.02em);text-wrap:balance}
+.ig-sub{font-size:calc(34*var(--p));line-height:1.3;color:var(--muted);margin-top:calc(22*var(--p));text-wrap:pretty}
+.ig-main{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:calc(var(--gap,44)*var(--p));overflow:hidden}
+.ig.fmt-web .ig-main{justify-content:flex-start;overflow:visible}
+.ig-main>*{flex:none;min-width:0}
+.ig-bt{font-family:var(--f-display);font-size:calc(38*var(--p));line-height:1.15;margin-bottom:calc(22*var(--p));font-weight:var(--bt-weight,700)}
+.ig-foot{flex:none;margin-top:calc(36*var(--p));padding-top:calc(22*var(--p));border-top:1px solid var(--line);font-size:calc(22*var(--p));color:var(--muted);line-height:1.4}
+.ig-foot p+p{margin-top:calc(6*var(--p))}
+.ig-source b{color:var(--ink)}
+.ig-row{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:calc(36*var(--p))}
+.ig-row-1{--n:1;--nf:1}.ig-row-2{--n:2;--nf:.8}.ig-row-3{--n:3;--nf:.5}
+.ig-num{font-family:var(--f-num);font-size:calc(var(--n-size)*var(--nf,1)*var(--p));line-height:.95;font-weight:var(--n-weight,800);letter-spacing:-.03em;color:var(--num-ink,var(--ink));white-space:nowrap}
+.ig-u{font-size:.5em;font-weight:600;letter-spacing:0;margin-inline:.06em}
+.ig-unit{font-size:.34em;font-weight:600;letter-spacing:0;margin-inline-start:.4em;color:var(--muted)}
+.ig-lab{font-size:calc(28*var(--p));line-height:1.25;margin-top:calc(10*var(--p));font-weight:600}
+.ig-note{font-size:calc(23*var(--p));color:var(--muted);margin-top:calc(8*var(--p));line-height:1.35}
+.ig-cmp-row{display:flex;gap:calc(28*var(--p));align-items:stretch}
+.ig-cmp-4 .ig-cmp-row{flex-wrap:wrap}.ig-cmp-4 .ig-ci{flex:1 1 40%}
+.ig-ci{flex:1 1 0;min-width:0}
+.ig-ci .ig-lab{margin-top:0}
+.ig-ci .ig-num{font-size:calc(var(--n-size)*.62*var(--p));margin-top:calc(8*var(--p))}
+.ig-cmp-3 .ig-ci .ig-num,.ig-cmp-4 .ig-ci .ig-num{font-size:calc(var(--n-size)*.44*var(--p))}
+.ig-vs{align-self:center;flex:none;font-family:var(--f-display);font-size:calc(26*var(--p));color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.ig-track{height:calc(22*var(--p));background:var(--ghost);margin-top:calc(16*var(--p));border-radius:var(--r,0)}
+.ig-fill{display:block;height:100%;background:var(--c1);border-radius:inherit}
+.ig-ci1 .ig-fill{background:var(--c2)}.ig-ci2 .ig-fill{background:var(--c3)}.ig-ci3 .ig-fill{background:var(--c4)}
+.ig-fig{margin:0}
+.ig-svg{display:block;width:calc(var(--svgw,900)*var(--p));max-width:100%;height:auto;margin-inline:0;direction:ltr;overflow:visible}
+.ig-iso .ig-svg{margin-inline:0}
+.ig-svg text{font-family:var(--f-text)}
+.ig-grid{stroke:var(--line);stroke-width:1.5}
+.ig-zero{stroke:var(--ink);stroke-width:2.5}
+.ig-t{fill:var(--muted)}
+.ig-l{fill:var(--ink);font-weight:600}
+.ig-v{fill:var(--ink);font-weight:700;font-family:var(--f-num)}
+.ig-s0{fill:var(--c1)}.ig-s1{fill:var(--c2)}.ig-s2{fill:var(--c3)}.ig-s3{fill:var(--c4)}.ig-s4{fill:var(--c5)}.ig-s5{fill:var(--c6)}
+.ig-slice{stroke:var(--bg);stroke-width:5}
+.ig-line{stroke:var(--c1);stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.ig-area{fill:var(--c1);opacity:.13}
+.ig-dot{fill:var(--bg);stroke:var(--c1);stroke-width:4}
+.ig-cn{fill:var(--ink);font-family:var(--f-num);font-weight:800}
+.ig-on{fill:var(--c1)}.ig-off{fill:var(--ghost)}
+.ig-iso figcaption{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 calc(22*var(--p));margin-top:calc(20*var(--p))}
+.ig-iso .ig-num{font-size:calc(var(--n-size)*.5*var(--p))}
+.ig-iso .ig-lab{margin-top:0}
+.ig-donut{display:flex;align-items:center;gap:calc(44*var(--p))}
+.ig-donut .ig-svg{width:calc(380*var(--p));flex:none;margin:0}
+.ig-legend{list-style:none;flex:1 1 0;min-width:0}
+.ig-legend li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:calc(16*var(--p));padding:calc(13*var(--p)) 0;border-bottom:1px solid var(--line);font-size:calc(27*var(--p));line-height:1.2}
+.ig-legend li:last-child{border-bottom:0}
+.ig-sw{width:calc(24*var(--p));height:calc(24*var(--p));background:var(--c1);border-radius:var(--r-sw,0)}
+.ig-sw1{background:var(--c2)}.ig-sw2{background:var(--c3)}.ig-sw3{background:var(--c4)}.ig-sw4{background:var(--c5)}.ig-sw5{background:var(--c6)}
+.ig-lv{font-family:var(--f-num);font-weight:700}
+.ig-steps{list-style:none;display:flex;flex-direction:column;gap:calc(28*var(--p))}
+.ig-steps li{position:relative;display:flex;gap:calc(26*var(--p));align-items:flex-start}
+.ig-steps li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:calc(25*var(--p));top:calc(56*var(--p));bottom:calc(-26*var(--p));width:calc(3*var(--p));background:var(--line)}
+.ig-dot-n{flex:none;width:calc(52*var(--p));height:calc(52*var(--p));border-radius:var(--r-dot,50%);background:var(--c1);color:var(--on-c1,#fff);display:grid;place-items:center;font-family:var(--f-num);font-weight:700;font-size:calc(26*var(--p))}
+.ig-when{font-size:calc(21*var(--p));letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.ig-st{font-size:calc(30*var(--p));font-weight:700;line-height:1.2}
+.ig-sx{font-size:calc(25*var(--p));color:var(--muted);margin-top:calc(4*var(--p));line-height:1.35}
+.ig-places{list-style:none}
+.ig-places li{display:flex;gap:calc(24*var(--p));align-items:center;padding:calc(18*var(--p)) 0;border-top:1px solid var(--line)}
+.ig-places li:last-child{border-bottom:1px solid var(--line)}
+.ig-places li>div{flex:1 1 0;min-width:0}
+.ig-pin{flex:none;width:calc(28*var(--p));height:calc(28*var(--p));background:var(--c1);border-radius:50% 50% 50% 0;transform:rotate(-45deg);margin-inline:calc(4*var(--p))}
+.ig-places .ig-lv{font-size:calc(40*var(--p));font-weight:800;white-space:nowrap}
+.ig-quote blockquote{margin:0}
+.ig-qt{font-family:var(--f-display);font-size:calc(46*var(--p));line-height:1.2;font-weight:var(--q-weight,600);text-wrap:balance}
+.ig-quote footer{margin-top:calc(20*var(--p));font-size:calc(24*var(--p));color:var(--muted)}
+.ig-by{font-weight:700;color:var(--ink)}
+.ig-role::before{content:" · "}
+.ig-callout{padding:calc(30*var(--p)) calc(36*var(--p));background:var(--callout-bg,var(--ghost));border-inline-start:calc(10*var(--p)) solid var(--accent)}
+.ig-callout .ig-bt{font-size:calc(32*var(--p));margin-bottom:calc(12*var(--p))}
+.ig-body p{font-size:calc(30*var(--p));line-height:1.45}
+.ig-body p+p,.ig-body p+ul,.ig-body ul+p{margin-top:.6em}
+.ig-body ul{list-style:none}
+.ig-body li{position:relative;padding-inline-start:1.1em;font-size:calc(30*var(--p));line-height:1.4}
+.ig-body li::before{content:"";position:absolute;inset-inline-start:0;top:.6em;width:.4em;height:.4em;background:var(--accent);border-radius:var(--r-dot,0)}
+.ig-textver{flex:none;width:min(100%,860px);background:#fff;color:#14161a;border-radius:10px;padding:28px 32px 32px;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.ig-textver h2{font-size:24px;margin-bottom:12px}
+.ig-textver h3{font-size:18px;margin:22px 0 6px}
+.ig-textver p,.ig-textver ul,.ig-textver ol,.ig-textver blockquote{margin:6px 0}
+.ig-textver ul,.ig-textver ol{padding-inline-start:1.3em}
+.ig-textver table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+.ig-textver caption{text-align:start;font-weight:600;padding-bottom:6px}
+.ig-textver th,.ig-textver td{border-bottom:1px solid #d9dce1;padding:6px 10px;text-align:start}
+.ig-textver thead th{border-bottom:2px solid #14161a}
+.ig-textver .num{text-align:end;font-variant-numeric:tabular-nums}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#14161a}
+.preview figcaption span{color:#4b5059;font-weight:400}
+.previews{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start}
+@media (max-width:640px){.ig.fmt-web{--k:.52}}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);overflow:hidden}
+  body{background:none;padding:0;display:block}
+  .ig{box-shadow:none}
+  .ig.fmt-web{--k:.62;width:100%}
+  html.web-print,html.web-print body{height:auto;overflow:visible}
+  .ig-textver,.ig-skip{display:none}
+}
+
+.theme-swiss{--bg:#ffffff;--ink:#0b0b0b;--muted:#656565;--line:#d6d6d6;--ghost:#ededed;--accent:#ff3d00;--c1:#0b0b0b;--c2:#ff3d00;--c3:#8f8f8f;--c4:#4a4a4a;--c5:#c4c4c4;--c6:#ff9a7a;--on-c1:#ffffff;
+  --f-display:"Archivo","Helvetica Neue",Helvetica,"Noto Sans","Noto Sans Arabic","Noto Sans JP",Arial,sans-serif;--f-text:"Archivo","Helvetica Neue",Helvetica,"Noto Sans","Noto Sans Arabic","Noto Sans JP",Arial,sans-serif;--f-num:"Archivo","Helvetica Neue",Helvetica,"Noto Sans",Arial,sans-serif;
+  --pad:80;--t-size:118;--n-size:180;--t-weight:800;--t-track:-.05em;--n-weight:800;--num-ink:#0b0b0b;--gap:50;--q-weight:500;--bt-weight:600;--callout-bg:transparent;--r-dot:50%}
+.theme-swiss .ig-head{padding-bottom:calc(36*var(--p))}
+.theme-swiss .ig-title{line-height:.92;max-width:92%}
+.theme-swiss .ig-kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;letter-spacing:.08em;font-size:calc(22*var(--p))}
+.theme-swiss .ig-sub{font-size:calc(34*var(--p));font-weight:400;max-width:78%;color:var(--ink);line-height:1.28;margin-top:calc(26*var(--p))}
+.theme-swiss .ig-main>.ig-block{border-top:calc(3*var(--p)) solid var(--ink);padding-top:calc(20*var(--p))}
+.theme-swiss .ig-bt{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:calc(22*var(--p));font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:calc(24*var(--p))}
+.theme-swiss .ig-num{letter-spacing:-.055em}
+.theme-swiss .ig-u{color:var(--accent);font-size:.44em;vertical-align:.62em;font-weight:600}
+.theme-swiss .ig-lab{font-weight:500;font-size:calc(28*var(--p))}
+.theme-swiss .ig-note{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:calc(20*var(--p))}
+.theme-swiss .ig-svg text{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.theme-swiss .ig-l{font-weight:500}
+.theme-swiss .ig-v{font-weight:500}
+.theme-swiss .ig-bar{rx:0}
+.theme-swiss .ig-grid{stroke-width:1}
+.theme-swiss .ig-ci1 .ig-fill{background:var(--accent)}
+.theme-swiss .ig-ci1 .ig-num{color:var(--accent)}
+.theme-swiss .ig-track{height:calc(14*var(--p))}
+.theme-swiss .ig-slice{stroke-width:4}
+.theme-swiss .ig-dot{stroke-width:5}
+.theme-swiss .ig-on{fill:var(--c1)}
+.theme-swiss .ig-off{fill:#e3e3e3}
+.theme-swiss .ig-iso .ig-num{color:var(--accent)}
+.theme-swiss .ig-legend li{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:calc(22*var(--p))}
+.theme-swiss .ig-dot-n{font-weight:600}
+.theme-swiss .ig-steps li:not(:last-child)::after{background:var(--ink);width:calc(2*var(--p))}
+.theme-swiss .ig-when{font-family:"IBM Plex Mono",ui-monospace,monospace;color:var(--accent)}
+.theme-swiss .ig-st{font-weight:600}
+.theme-swiss .ig-pin{background:var(--accent)}
+.theme-swiss .ig-places li{border-top:calc(1*var(--p)) solid var(--ink)}
+.theme-swiss .ig-qt{font-size:calc(54*var(--p));letter-spacing:-.03em;line-height:1.1;max-width:92%}
+.theme-swiss .ig-qt::before{content:"\201C";color:var(--accent);margin-inline-end:.05em}
+.theme-swiss .ig-callout{border-inline-start:0;border-top:calc(8*var(--p)) solid var(--accent);padding:calc(22*var(--p)) 0 0}
+.theme-swiss .ig-foot{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:calc(19*var(--p));border-top:calc(3*var(--p)) solid var(--ink)}
+
+</style>
+</head>
+<body>
+<a class="ig-skip" href="#ig0-text">Skip to the text version</a>
+<article class="ig theme-swiss fmt-letter" data-fixed="1" style="--w:215.9mm;--h:279.4mm;--k:0.75556" aria-labelledby="ig0-title">
+<header class="ig-head"><p class="ig-kicker" dir="auto">Household log · fictional</p><h1 class="ig-title" id="ig0-title" dir="auto">Where our water goes</h1><p class="ig-sub" dir="auto">A home of four, measured for one year.</p></header>
+<div class="ig-main">
+<section class="ig-block ig-row ig-row-1"><div class="ig-stat"><p class="ig-num">118<span class="ig-unit">L</span></p><p class="ig-lab" dir="auto">per person per day, this year</p></div></section>
+<section class="ig-block ig-chart ig-k-bar"><h2 class="ig-bt" dir="auto">By use</h2><figure class="ig-fig"><svg class="ig-svg" viewBox="0 0 900 370" width="900" height="370" role="img" aria-labelledby="ig0b1-t ig0b1-d" focusable="false"><title id="ig0b1-t">By use</title><desc id="ig0b1-d">Bar chart. Shower: 46 L; Toilet: 31 L; Laundry: 17 L; Kitchen: 14 L; Garden: 10 L.</desc><line class="ig-grid" x1="0" x2="0" y1="6" y2="326"/><text class="ig-t" x="0" y="358" text-anchor="start" font-size="22">0</text><line class="ig-grid" x1="165.3" x2="165.3" y1="6" y2="326"/><text class="ig-t" x="165.3" y="358" text-anchor="middle" font-size="22">10</text><line class="ig-grid" x1="330.59" x2="330.59" y1="6" y2="326"/><text class="ig-t" x="330.59" y="358" text-anchor="middle" font-size="22">20</text><line class="ig-grid" x1="495.89" x2="495.89" y1="6" y2="326"/><text class="ig-t" x="495.89" y="358" text-anchor="middle" font-size="22">30</text><line class="ig-grid" x1="661.18" x2="661.18" y1="6" y2="326"/><text class="ig-t" x="661.18" y="358" text-anchor="middle" font-size="22">40</text><line class="ig-grid" x1="826.48" x2="826.48" y1="6" y2="326"/><text class="ig-t" x="826.48" y="358" text-anchor="middle" font-size="22">50</text><text class="ig-l" x="14" y="32" font-size="24">Shower</text><rect class="ig-bar ig-s0" data-v="46" x="0" y="42" width="760.36" height="24"/><text class="ig-v" x="770.36" y="62" text-anchor="start" font-size="24">46 L</text><text class="ig-l" x="14" y="96" font-size="24">Toilet</text><rect class="ig-bar ig-s0" data-v="31" x="0" y="106" width="512.42" height="24"/><text class="ig-v" x="522.42" y="126" text-anchor="start" font-size="24">31 L</text><text class="ig-l" x="14" y="160" font-size="24">Laundry</text><rect class="ig-bar ig-s0" data-v="17" x="0" y="170" width="281" height="24"/><text class="ig-v" x="291" y="190" text-anchor="start" font-size="24">17 L</text><text class="ig-l" x="14" y="224" font-size="24">Kitchen</text><rect class="ig-bar ig-s0" data-v="14" x="0" y="234" width="231.41" height="24"/><text class="ig-v" x="241.41" y="254" text-anchor="start" font-size="24">14 L</text><text class="ig-l" x="14" y="288" font-size="24">Garden</text><rect class="ig-bar ig-s0" data-v="10" x="0" y="298" width="165.3" height="24"/><text class="ig-v" x="175.3" y="318" text-anchor="start" font-size="24">10 L</text><line class="ig-zero" x1="0" x2="0" y1="6" y2="326"/></svg></figure></section>
+<section class="ig-block ig-cmp ig-cmp-2"><h2 class="ig-bt" dir="auto">This year and last year</h2><div class="ig-cmp-row"><div class="ig-ci ig-ci0"><p class="ig-lab" dir="auto">Last year</p><p class="ig-num">131<span class="ig-unit">L</span></p><div class="ig-track"><span class="ig-fill" data-pct="100" style="width:100%"></span></div></div><span class="ig-vs" aria-hidden="true">vs</span><div class="ig-ci ig-ci1"><p class="ig-lab" dir="auto">This year</p><p class="ig-num">118<span class="ig-unit">L</span></p><div class="ig-track"><span class="ig-fill" data-pct="90.08" style="width:90.08%"></span></div></div></div></section>
+<section class="ig-block ig-callout"><div class="ig-body"><p dir="auto">We fitted a low-flow shower head, put a rain butt on the shed and wash full loads only.</p></div></section>
+</div>
+<footer class="ig-foot"><p class="ig-source" dir="auto">The figures are the author&#39;s own data.</p><p dir="auto">Invented household for this example.</p></footer>
+</article>
+<section class="ig-textver" id="ig0-text" aria-labelledby="ig0-text-h"><h2 id="ig0-text-h">Text version: <span dir="auto">Where our water goes</span></h2><p dir="auto">A home of four, measured for one year.</p><section class="ig-tb"><h3 dir="auto">Key figure</h3><ul><li dir="auto">per person per day, this year: <strong>118 L</strong></li></ul></section>
+<section class="ig-tb"><h3 dir="auto">By use</h3><p dir="auto">Bar chart. Highest: Shower (46 L). Lowest: Garden (10 L).</p><table id="ig0b1-table"><caption>Data table: By use</caption><thead><tr><th scope="col">Item</th><th scope="col" class="num">Value</th></tr></thead><tbody><tr><th scope="row" dir="auto">Shower</th><td class="num">46 L</td></tr><tr><th scope="row" dir="auto">Toilet</th><td class="num">31 L</td></tr><tr><th scope="row" dir="auto">Laundry</th><td class="num">17 L</td></tr><tr><th scope="row" dir="auto">Kitchen</th><td class="num">14 L</td></tr><tr><th scope="row" dir="auto">Garden</th><td class="num">10 L</td></tr></tbody></table></section>
+<section class="ig-tb"><h3 dir="auto">This year and last year</h3><table id="ig0b2-table"><caption>This year and last year</caption><thead><tr><th scope="col">Item</th><th scope="col" class="num">Value</th></tr></thead><tbody><tr><th scope="row" dir="auto">Last year</th><td class="num">131 L</td></tr><tr><th scope="row" dir="auto">This year</th><td class="num">118 L</td></tr></tbody></table></section>
+<section class="ig-tb"><h3 dir="auto">Note</h3><p dir="auto">We fitted a low-flow shower head, put a rain butt on the shed and wash full loads only.</p></section><p dir="auto">The figures are the author&#39;s own data.</p></section>
+<script>(function(){function over(m){return m.scrollHeight>m.clientHeight+2||m.scrollWidth>m.clientWidth+2}
+function fit(){var bad=0;document.querySelectorAll('.ig[data-fixed]').forEach(function(c){var m=c.querySelector('.ig-main');var s=1;c.style.setProperty('--s','1');while(m&&over(m)&&s>0.5){s=Math.round((s-0.02)*100)/100;c.style.setProperty('--s',String(s));}c.setAttribute('data-scale',String(s));if(m&&over(m))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

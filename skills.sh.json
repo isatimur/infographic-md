@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Infographic",
+      "description": "Give your agent the numbers and the story, get an infographic for print and social media.",
+      "skills": ["infographic-md"]
+    }
+  ]
+}

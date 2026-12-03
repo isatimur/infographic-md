@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/infographic-md.schema.json",
+  "title": "Where our water goes",
+  "kicker": "Household log · fictional",
+  "subtitle": "A home of four, measured for one year.",
+  "ownData": true,
+  "footer": "Invented household for this example.",
+  "theme": "swiss",
+  "format": "letter",
+  "lang": "en",
+  "blocks": [
+    { "type": "bigNumber", "value": 118, "unit": "L", "label": "per person per day, this year" },
+    {
+      "type": "bar",
+      "title": "By use",
+      "unit": "L",
+      "data": [
+        { "label": "Shower", "value": 46 },
+        { "label": "Toilet", "value": 31 },
+        { "label": "Laundry", "value": 17 },
+        { "label": "Kitchen", "value": 14 },
+        { "label": "Garden", "value": 10 }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "This year and last year",
+      "unit": "L",
+      "items": [
+        { "label": "Last year", "value": 131 },
+        { "label": "This year", "value": 118 }
+      ]
+    },
+    { "type": "callout", "text": "We fitted a low-flow shower head, put a rain butt on the shed and wash full loads only." }
+  ]
+}

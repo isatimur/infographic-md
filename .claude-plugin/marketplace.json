@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "infographic-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent the numbers and the story, get an infographic for print and social media. Install via /plugin marketplace add isatimur/infographic-md or npx skills add isatimur/infographic-md.",
+  "plugins": [
+    {
+      "name": "infographic-md",
+      "source": "./",
+      "description": "infographic-md skill: numbers and a source → JSON → validate → theme previews → an infographic as HTML, PNG or PDF.",
+      "homepage": "https://isatimur.github.io/infographic-md/",
+      "license": "MIT",
+      "keywords": ["infographic", "charts", "png", "pdf", "agent-skill"]
+    }
+  ]
+}

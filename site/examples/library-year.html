@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A year at Northgate Library</title>
+<meta name="description" content="What a small town borrowed, joined and celebrated in 2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700;800&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
+<style>
+@page{size:1080px 3000px;margin:0}
+:root{--page-w:1080px;--page-h:3000px}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d7d9de;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#14161a;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 16px 64px}
+.ig-skip{position:absolute;left:12px;top:-60px;background:#14161a;color:#fff;padding:10px 16px;border-radius:6px;z-index:10;font:600 15px system-ui,sans-serif}
+.ig-skip:focus{top:12px;outline:3px solid #ffbf47}
+.ig{--s:1;--p:calc(var(--k)*var(--s)*1px);position:relative;flex:none;width:var(--w);height:var(--h);display:flex;flex-direction:column;overflow:hidden;background:var(--bg);color:var(--ink);
+  font-family:var(--f-text);font-size:calc(30*var(--p));line-height:1.35;padding:calc(var(--pad)*var(--k)*1px);overflow-wrap:anywhere;font-variant-numeric:tabular-nums;box-shadow:0 2px 6px rgba(0,0,0,.1),0 22px 54px rgba(0,0,0,.2)}
+.ig.fmt-web{--k:.7037;width:min(760px,100%);height:auto;overflow:visible}
+.ig-head{flex:none;margin-bottom:calc(40*var(--p))}
+.ig-kicker{font-size:calc(24*var(--p));letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:calc(18*var(--p))}
+.ig-title{font-family:var(--f-display);font-size:calc(var(--t-size)*var(--p));line-height:1.04;font-weight:var(--t-weight,800);letter-spacing:var(--t-track,-.02em);text-wrap:balance}
+.ig-sub{font-size:calc(34*var(--p));line-height:1.3;color:var(--muted);margin-top:calc(22*var(--p));text-wrap:pretty}
+.ig-main{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:calc(var(--gap,44)*var(--p));overflow:hidden}
+.ig.fmt-web .ig-main{justify-content:flex-start;overflow:visible}
+.ig-main>*{flex:none;min-width:0}
+.ig-bt{font-family:var(--f-display);font-size:calc(38*var(--p));line-height:1.15;margin-bottom:calc(22*var(--p));font-weight:var(--bt-weight,700)}
+.ig-foot{flex:none;margin-top:calc(36*var(--p));padding-top:calc(22*var(--p));border-top:1px solid var(--line);font-size:calc(22*var(--p));color:var(--muted);line-height:1.4}
+.ig-foot p+p{margin-top:calc(6*var(--p))}
+.ig-source b{color:var(--ink)}
+.ig-row{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:calc(36*var(--p))}
+.ig-row-1{--n:1;--nf:1}.ig-row-2{--n:2;--nf:.8}.ig-row-3{--n:3;--nf:.5}
+.ig-num{font-family:var(--f-num);font-size:calc(var(--n-size)*var(--nf,1)*var(--p));line-height:.95;font-weight:var(--n-weight,800);letter-spacing:-.03em;color:var(--num-ink,var(--ink));white-space:nowrap}
+.ig-u{font-size:.5em;font-weight:600;letter-spacing:0;margin-inline:.06em}
+.ig-unit{font-size:.34em;font-weight:600;letter-spacing:0;margin-inline-start:.4em;color:var(--muted)}
+.ig-lab{font-size:calc(28*var(--p));line-height:1.25;margin-top:calc(10*var(--p));font-weight:600}
+.ig-note{font-size:calc(23*var(--p));color:var(--muted);margin-top:calc(8*var(--p));line-height:1.35}
+.ig-cmp-row{display:flex;gap:calc(28*var(--p));align-items:stretch}
+.ig-cmp-4 .ig-cmp-row{flex-wrap:wrap}.ig-cmp-4 .ig-ci{flex:1 1 40%}
+.ig-ci{flex:1 1 0;min-width:0}
+.ig-ci .ig-lab{margin-top:0}
+.ig-ci .ig-num{font-size:calc(var(--n-size)*.62*var(--p));margin-top:calc(8*var(--p))}
+.ig-cmp-3 .ig-ci .ig-num,.ig-cmp-4 .ig-ci .ig-num{font-size:calc(var(--n-size)*.44*var(--p))}
+.ig-vs{align-self:center;flex:none;font-family:var(--f-display);font-size:calc(26*var(--p));color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.ig-track{height:calc(22*var(--p));background:var(--ghost);margin-top:calc(16*var(--p));border-radius:var(--r,0)}
+.ig-fill{display:block;height:100%;background:var(--c1);border-radius:inherit}
+.ig-ci1 .ig-fill{background:var(--c2)}.ig-ci2 .ig-fill{background:var(--c3)}.ig-ci3 .ig-fill{background:var(--c4)}
+.ig-fig{margin:0}
+.ig-svg{display:block;width:calc(var(--svgw,900)*var(--p));max-width:100%;height:auto;margin-inline:0;direction:ltr;overflow:visible}
+.ig-iso .ig-svg{margin-inline:0}
+.ig-svg text{font-family:var(--f-text)}
+.ig-grid{stroke:var(--line);stroke-width:1.5}
+.ig-zero{stroke:var(--ink);stroke-width:2.5}
+.ig-t{fill:var(--muted)}
+.ig-l{fill:var(--ink);font-weight:600}
+.ig-v{fill:var(--ink);font-weight:700;font-family:var(--f-num)}
+.ig-s0{fill:var(--c1)}.ig-s1{fill:var(--c2)}.ig-s2{fill:var(--c3)}.ig-s3{fill:var(--c4)}.ig-s4{fill:var(--c5)}.ig-s5{fill:var(--c6)}
+.ig-slice{stroke:var(--bg);stroke-width:5}
+.ig-line{stroke:var(--c1);stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.ig-area{fill:var(--c1);opacity:.13}
+.ig-dot{fill:var(--bg);stroke:var(--c1);stroke-width:4}
+.ig-cn{fill:var(--ink);font-family:var(--f-num);font-weight:800}
+.ig-on{fill:var(--c1)}.ig-off{fill:var(--ghost)}
+.ig-iso figcaption{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 calc(22*var(--p));margin-top:calc(20*var(--p))}
+.ig-iso .ig-num{font-size:calc(var(--n-size)*.5*var(--p))}
+.ig-iso .ig-lab{margin-top:0}
+.ig-donut{display:flex;align-items:center;gap:calc(44*var(--p))}
+.ig-donut .ig-svg{width:calc(380*var(--p));flex:none;margin:0}
+.ig-legend{list-style:none;flex:1 1 0;min-width:0}
+.ig-legend li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:calc(16*var(--p));padding:calc(13*var(--p)) 0;border-bottom:1px solid var(--line);font-size:calc(27*var(--p));line-height:1.2}
+.ig-legend li:last-child{border-bottom:0}
+.ig-sw{width:calc(24*var(--p));height:calc(24*var(--p));background:var(--c1);border-radius:var(--r-sw,0)}
+.ig-sw1{background:var(--c2)}.ig-sw2{background:var(--c3)}.ig-sw3{background:var(--c4)}.ig-sw4{background:var(--c5)}.ig-sw5{background:var(--c6)}
+.ig-lv{font-family:var(--f-num);font-weight:700}
+.ig-steps{list-style:none;display:flex;flex-direction:column;gap:calc(28*var(--p))}
+.ig-steps li{position:relative;display:flex;gap:calc(26*var(--p));align-items:flex-start}
+.ig-steps li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:calc(25*var(--p));top:calc(56*var(--p));bottom:calc(-26*var(--p));width:calc(3*var(--p));background:var(--line)}
+.ig-dot-n{flex:none;width:calc(52*var(--p));height:calc(52*var(--p));border-radius:var(--r-dot,50%);background:var(--c1);color:var(--on-c1,#fff);display:grid;place-items:center;font-family:var(--f-num);font-weight:700;font-size:calc(26*var(--p))}
+.ig-when{font-size:calc(21*var(--p));letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.ig-st{font-size:calc(30*var(--p));font-weight:700;line-height:1.2}
+.ig-sx{font-size:calc(25*var(--p));color:var(--muted);margin-top:calc(4*var(--p));line-height:1.35}
+.ig-places{list-style:none}
+.ig-places li{display:flex;gap:calc(24*var(--p));align-items:center;padding:calc(18*var(--p)) 0;border-top:1px solid var(--line)}
+.ig-places li:last-child{border-bottom:1px solid var(--line)}
+.ig-places li>div{flex:1 1 0;min-width:0}
+.ig-pin{flex:none;width:calc(28*var(--p));height:calc(28*var(--p));background:var(--c1);border-radius:50% 50% 50% 0;transform:rotate(-45deg);margin-inline:calc(4*var(--p))}
+.ig-places .ig-lv{font-size:calc(40*var(--p));font-weight:800;white-space:nowrap}
+.ig-quote blockquote{margin:0}
+.ig-qt{font-family:var(--f-display);font-size:calc(46*var(--p));line-height:1.2;font-weight:var(--q-weight,600);text-wrap:balance}
+.ig-quote footer{margin-top:calc(20*var(--p));font-size:calc(24*var(--p));color:var(--muted)}
+.ig-by{font-weight:700;color:var(--ink)}
+.ig-role::before{content:" · "}
+.ig-callout{padding:calc(30*var(--p)) calc(36*var(--p));background:var(--callout-bg,var(--ghost));border-inline-start:calc(10*var(--p)) solid var(--accent)}
+.ig-callout .ig-bt{font-size:calc(32*var(--p));margin-bottom:calc(12*var(--p))}
+.ig-body p{font-size:calc(30*var(--p));line-height:1.45}
+.ig-body p+p,.ig-body p+ul,.ig-body ul+p{margin-top:.6em}
+.ig-body ul{list-style:none}
+.ig-body li{position:relative;padding-inline-start:1.1em;font-size:calc(30*var(--p));line-height:1.4}
+.ig-body li::before{content:"";position:absolute;inset-inline-start:0;top:.6em;width:.4em;height:.4em;background:var(--accent);border-radius:var(--r-dot,0)}
+.ig-textver{flex:none;width:min(100%,860px);background:#fff;color:#14161a;border-radius:10px;padding:28px 32px 32px;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.ig-textver h2{font-size:24px;margin-bottom:12px}
+.ig-textver h3{font-size:18px;margin:22px 0 6px}
+.ig-textver p,.ig-textver ul,.ig-textver ol,.ig-textver blockquote{margin:6px 0}
+.ig-textver ul,.ig-textver ol{padding-inline-start:1.3em}
+.ig-textver table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+.ig-textver caption{text-align:start;font-weight:600;padding-bottom:6px}
+.ig-textver th,.ig-textver td{border-bottom:1px solid #d9dce1;padding:6px 10px;text-align:start}
+.ig-textver thead th{border-bottom:2px solid #14161a}
+.ig-textver .num{text-align:end;font-variant-numeric:tabular-nums}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#14161a}
+.preview figcaption span{color:#4b5059;font-weight:400}
+.previews{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start}
+@media (max-width:640px){.ig.fmt-web{--k:.52}}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);overflow:hidden}
+  body{background:none;padding:0;display:block}
+  .ig{box-shadow:none}
+  .ig.fmt-web{--k:.62;width:100%}
+  html.web-print,html.web-print body{height:auto;overflow:visible}
+  .ig-textver,.ig-skip{display:none}
+}
+
+.theme-editorial{--bg:#ffffff;--ink:#0e1a2b;--muted:#4f5b70;--line:#d3d9e3;--ghost:#e6eaf1;--accent:#c8102e;--c1:#12467a;--c2:#c8102e;--c3:#4f9bd0;--c4:#e0a000;--c5:#6c7b91;--c6:#1f8a70;--on-c1:#ffffff;
+  --f-display:"Source Serif 4","Noto Serif","Noto Naskh Arabic","Noto Serif JP",Georgia,serif;--f-text:"Source Sans 3","Noto Sans","Noto Sans Arabic","Noto Sans JP",system-ui,sans-serif;--f-num:"Source Serif 4","Noto Serif",Georgia,serif;
+  --pad:76;--t-size:100;--n-size:170;--t-weight:800;--t-track:-.025em;--num-ink:#12467a;--gap:44;--bt-weight:700;--q-weight:500}
+.theme-editorial::before{content:"";position:absolute;inset-inline:0;top:0;height:calc(18*var(--k)*1px);background:var(--accent)}
+.theme-editorial .ig-head{padding:calc(30*var(--p)) 0 calc(30*var(--p));border-bottom:calc(4*var(--p)) solid var(--ink)}
+.theme-editorial .ig-kicker{font-size:calc(25*var(--p));letter-spacing:.12em}
+.theme-editorial .ig-sub{font-family:var(--f-display);font-size:calc(36*var(--p));font-weight:400;color:var(--muted)}
+.theme-editorial .ig-bt{font-family:var(--f-text);font-size:calc(28*var(--p));letter-spacing:.04em;text-transform:uppercase;font-weight:700;padding-top:calc(14*var(--p));border-top:calc(2*var(--p)) solid var(--ink);margin-bottom:calc(20*var(--p))}
+.theme-editorial .ig-num{font-weight:800;letter-spacing:-.035em}
+.theme-editorial .ig-u{font-size:.46em;font-weight:600;vertical-align:.5em;margin-inline:.04em;color:var(--accent)}
+.theme-editorial .ig-stat{border-top:calc(2*var(--p)) solid var(--ink);padding-top:calc(18*var(--p))}
+.theme-editorial .ig-lab{font-size:calc(29*var(--p));font-weight:600}
+.theme-editorial .ig-track{height:calc(18*var(--p))}
+.theme-editorial .ig-bar{rx:0}
+.theme-editorial .ig-qt{font-style:italic;position:relative;padding-top:calc(64*var(--p))}
+.theme-editorial .ig-qt::before{content:"\201C";position:absolute;top:calc(-8*var(--p));inset-inline-start:0;font-size:calc(150*var(--p));line-height:1;color:var(--accent);font-style:normal}
+.theme-editorial .ig-callout{background:var(--ghost);border-inline-start-width:calc(8*var(--p))}
+.theme-editorial .ig-foot{border-top:calc(2*var(--p)) solid var(--ink)}
+.theme-editorial .ig-dot-n{font-weight:700}
+.theme-editorial .ig-pin{background:var(--accent)}
+
+</style>
+</head>
+<body>
+<a class="ig-skip" href="#ig0-text">Skip to the text version</a>
+<article class="ig theme-editorial fmt-long" data-fixed="1" style="--w:1080px;--h:3000px;--k:1" aria-labelledby="ig0-title">
+<header class="ig-head"><p class="ig-kicker" dir="auto">Annual snapshot · fictional</p><h1 class="ig-title" id="ig0-title" dir="auto">A year at Northgate Library</h1><p class="ig-sub" dir="auto">What a small town borrowed, joined and celebrated in 2025.</p></header>
+<div class="ig-main">
+<section class="ig-block ig-row ig-row-3"><div class="ig-stat"><p class="ig-num">46,210</p><p class="ig-lab" dir="auto">books borrowed</p></div><div class="ig-stat"><p class="ig-num">6,300</p><p class="ig-lab" dir="auto">active members</p></div><div class="ig-stat"><p class="ig-num">312</p><p class="ig-lab" dir="auto">events held</p></div></section>
+<section class="ig-block ig-chart ig-k-column"><h2 class="ig-bt" dir="auto">Loans per month</h2><figure class="ig-fig"><svg class="ig-svg" viewBox="0 0 900 466" width="900" height="466" role="img" aria-labelledby="ig0b3-t ig0b3-d" focusable="false"><title id="ig0b3-t">Loans per month</title><desc id="ig0b3-d">Column chart. Jan: 3,120; Feb: 2,980; Mar: 3,450; Apr: 3,890; May: 4,120; Jun: 4,560; Jul: 4,010; Aug: 3,680; Sep: 4,390; Oct: 4,510; Nov: 4,270; Dec: 3,230.</desc><line class="ig-grid" x1="90.2" x2="900" y1="380" y2="380"/><text class="ig-t" x="78.2" y="387" text-anchor="end" font-size="22">0</text><line class="ig-grid" x1="90.2" x2="900" y1="312" y2="312"/><text class="ig-t" x="78.2" y="319" text-anchor="end" font-size="22">1,000</text><line class="ig-grid" x1="90.2" x2="900" y1="244" y2="244"/><text class="ig-t" x="78.2" y="251" text-anchor="end" font-size="22">2,000</text><line class="ig-grid" x1="90.2" x2="900" y1="176" y2="176"/><text class="ig-t" x="78.2" y="183" text-anchor="end" font-size="22">3,000</text><line class="ig-grid" x1="90.2" x2="900" y1="108" y2="108"/><text class="ig-t" x="78.2" y="115" text-anchor="end" font-size="22">4,000</text><line class="ig-grid" x1="90.2" x2="900" y1="40" y2="40"/><text class="ig-t" x="78.2" y="47" text-anchor="end" font-size="22">5,000</text><rect class="ig-bar ig-s0" data-v="3120" x="102.35" y="167.84" width="43.19" height="212.16"/><text class="ig-v" x="123.94" y="157.84" text-anchor="middle" font-size="20">3,120</text><text class="ig-l" x="123.94" y="412" text-anchor="middle" font-size="18">Jan</text><rect class="ig-bar ig-s0" data-v="2980" x="169.83" y="177.36" width="43.19" height="202.64"/><text class="ig-v" x="191.43" y="167.36" text-anchor="middle" font-size="20">2,980</text><text class="ig-l" x="191.43" y="412" text-anchor="middle" font-size="18">Feb</text><rect class="ig-bar ig-s0" data-v="3450" x="237.31" y="145.4" width="43.19" height="234.6"/><text class="ig-v" x="258.91" y="135.4" text-anchor="middle" font-size="20">3,450</text><text class="ig-l" x="258.91" y="412" text-anchor="middle" font-size="18">Mar</text><rect class="ig-bar ig-s0" data-v="3890" x="304.8" y="115.48" width="43.19" height="264.52"/><text class="ig-v" x="326.39" y="105.48" text-anchor="middle" font-size="20">3,890</text><text class="ig-l" x="326.39" y="412" text-anchor="middle" font-size="18">Apr</text><rect class="ig-bar ig-s0" data-v="4120" x="372.28" y="99.84" width="43.19" height="280.16"/><text class="ig-v" x="393.88" y="89.84" text-anchor="middle" font-size="20">4,120</text><text class="ig-l" x="393.88" y="412" text-anchor="middle" font-size="18">May</text><rect class="ig-bar ig-s0" data-v="4560" x="439.76" y="69.92" width="43.19" height="310.08"/><text class="ig-v" x="461.36" y="59.92" text-anchor="middle" font-size="20">4,560</text><text class="ig-l" x="461.36" y="412" text-anchor="middle" font-size="18">Jun</text><rect class="ig-bar ig-s0" data-v="4010" x="507.25" y="107.32" width="43.19" height="272.68"/><text class="ig-v" x="528.84" y="97.32" text-anchor="middle" font-size="20">4,010</text><text class="ig-l" x="528.84" y="412" text-anchor="middle" font-size="18">Jul</text><rect class="ig-bar ig-s0" data-v="3680" x="574.73" y="129.76" width="43.19" height="250.24"/><text class="ig-v" x="596.33" y="119.76" text-anchor="middle" font-size="20">3,680</text><text class="ig-l" x="596.33" y="412" text-anchor="middle" font-size="18">Aug</text><rect class="ig-bar ig-s0" data-v="4390" x="642.21" y="81.48" width="43.19" height="298.52"/><text class="ig-v" x="663.81" y="71.48" text-anchor="middle" font-size="20">4,390</text><text class="ig-l" x="663.81" y="412" text-anchor="middle" font-size="18">Sep</text><rect class="ig-bar ig-s0" data-v="4510" x="709.7" y="73.32" width="43.19" height="306.68"/><text class="ig-v" x="731.29" y="63.32" text-anchor="middle" font-size="20">4,510</text><text class="ig-l" x="731.29" y="412" text-anchor="middle" font-size="18">Oct</text><rect class="ig-bar ig-s0" data-v="4270" x="777.18" y="89.64" width="43.19" height="290.36"/><text class="ig-v" x="798.78" y="79.64" text-anchor="middle" font-size="20">4,270</text><text class="ig-l" x="798.78" y="412" text-anchor="middle" font-size="18">Nov</text><rect class="ig-bar ig-s0" data-v="3230" x="844.66" y="160.36" width="43.19" height="219.64"/><text class="ig-v" x="866.26" y="150.36" text-anchor="middle" font-size="20">3,230</text><text class="ig-l" x="866.26" y="412" text-anchor="middle" font-size="18">Dec</text><line class="ig-zero" x1="90.2" x2="900" y1="380" y2="380"/></svg></figure></section>
+<section class="ig-block ig-chart ig-k-donut"><h2 class="ig-bt" dir="auto">Members by age</h2><figure class="ig-fig"><div class="ig-donut"><svg class="ig-svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-labelledby="ig0b4-t ig0b4-d" focusable="false"><title id="ig0b4-t">Members by age</title><desc id="ig0b4-d">Donut chart. Under 12: 1,480; 12 to 17: 910; 18 to 39: 1,620; 40 to 64: 1,390; 65 and over: 900.</desc><path class="ig-slice ig-s0" data-v="1480" d="M210 6 A204 204 0 0 1 413.09 190.7 L337.43 197.89 A128 128 0 0 0 210 82 Z"/><path class="ig-slice ig-s1" data-v="910" d="M413.09 190.7 A204 204 0 0 1 350.24 358.15 L297.99 302.96 A128 128 0 0 0 337.43 197.89 Z"/><path class="ig-slice ig-s2" data-v="1620" d="M350.24 358.15 A204 204 0 0 1 55.71 343.45 L113.19 293.73 A128 128 0 0 0 297.99 302.96 Z"/><path class="ig-slice ig-s3" data-v="1390" d="M55.71 343.45 A204 204 0 0 1 50.51 82.81 L109.93 130.19 A128 128 0 0 0 113.19 293.73 Z"/><path class="ig-slice ig-s4" data-v="900" d="M50.51 82.81 A204 204 0 0 1 210 6 L210 82 A128 128 0 0 0 109.93 130.19 Z"/><text class="ig-cn" x="210" y="224" text-anchor="middle" font-size="64">6,300</text><text class="ig-t" x="210" y="262" text-anchor="middle" font-size="22">Total</text></svg><ul class="ig-legend"><li><span class="ig-sw ig-sw0"></span><span class="ig-ll" dir="auto">Under 12</span><span class="ig-lv">1,480</span></li><li><span class="ig-sw ig-sw1"></span><span class="ig-ll" dir="auto">12 to 17</span><span class="ig-lv">910</span></li><li><span class="ig-sw ig-sw2"></span><span class="ig-ll" dir="auto">18 to 39</span><span class="ig-lv">1,620</span></li><li><span class="ig-sw ig-sw3"></span><span class="ig-ll" dir="auto">40 to 64</span><span class="ig-lv">1,390</span></li><li><span class="ig-sw ig-sw4"></span><span class="ig-ll" dir="auto">65 and over</span><span class="ig-lv">900</span></li></ul></div></figure></section>
+<section class="ig-block ig-timeline"><h2 class="ig-bt" dir="auto">The year in four steps</h2><ol class="ig-steps"><li><span class="ig-dot-n">1</span><div><p class="ig-when" dir="auto">March</p><p class="ig-st" dir="auto">Children&#39;s corner opens</p><p class="ig-sx" dir="auto">New low shelves and a reading rug.</p></div></li><li><span class="ig-dot-n">2</span><div><p class="ig-when" dir="auto">June</p><p class="ig-st" dir="auto">Summer reading challenge starts</p></div></li><li><span class="ig-dot-n">3</span><div><p class="ig-when" dir="auto">September</p><p class="ig-st" dir="auto">Evening hours extended</p></div></li><li><span class="ig-dot-n">4</span><div><p class="ig-when" dir="auto">November</p><p class="ig-st" dir="auto">Book swap weekend</p><p class="ig-sx" dir="auto">Bring one, take one.</p></div></li></ol></section>
+</div>
+<footer class="ig-foot"><p class="ig-source" dir="auto"><b>Source:</b> Fictional data, invented for this example. Northgate does not exist.</p><p dir="auto">Northgate Library · example.com/northgate</p></footer>
+</article>
+<section class="ig-textver" id="ig0-text" aria-labelledby="ig0-text-h"><h2 id="ig0-text-h">Text version: <span dir="auto">A year at Northgate Library</span></h2><p dir="auto">What a small town borrowed, joined and celebrated in 2025.</p><section class="ig-tb"><h3 dir="auto">Key figure</h3><ul><li dir="auto">books borrowed: <strong>46,210</strong></li><li dir="auto">active members: <strong>6,300</strong></li><li dir="auto">events held: <strong>312</strong></li></ul></section>
+<section class="ig-tb"><h3 dir="auto">Loans per month</h3><p dir="auto">Column chart. Highest: Jun (4,560). Lowest: Feb (2,980).</p><table id="ig0b3-table"><caption>Data table: Loans per month</caption><thead><tr><th scope="col">Item</th><th scope="col" class="num">Value</th></tr></thead><tbody><tr><th scope="row" dir="auto">Jan</th><td class="num">3,120</td></tr><tr><th scope="row" dir="auto">Feb</th><td class="num">2,980</td></tr><tr><th scope="row" dir="auto">Mar</th><td class="num">3,450</td></tr><tr><th scope="row" dir="auto">Apr</th><td class="num">3,890</td></tr><tr><th scope="row" dir="auto">May</th><td class="num">4,120</td></tr><tr><th scope="row" dir="auto">Jun</th><td class="num">4,560</td></tr><tr><th scope="row" dir="auto">Jul</th><td class="num">4,010</td></tr><tr><th scope="row" dir="auto">Aug</th><td class="num">3,680</td></tr><tr><th scope="row" dir="auto">Sep</th><td class="num">4,390</td></tr><tr><th scope="row" dir="auto">Oct</th><td class="num">4,510</td></tr><tr><th scope="row" dir="auto">Nov</th><td class="num">4,270</td></tr><tr><th scope="row" dir="auto">Dec</th><td class="num">3,230</td></tr></tbody></table></section>
+<section class="ig-tb"><h3 dir="auto">Members by age</h3><p dir="auto">Donut chart. Highest: 18 to 39 (1,620). Lowest: 65 and over (900).</p><table id="ig0b4-table"><caption>Data table: Members by age</caption><thead><tr><th scope="col">Item</th><th scope="col" class="num">Value</th><th scope="col" class="num">Share</th></tr></thead><tbody><tr><th scope="row" dir="auto">Under 12</th><td class="num">1,480</td><td class="num">23.5%</td></tr><tr><th scope="row" dir="auto">12 to 17</th><td class="num">910</td><td class="num">14.4%</td></tr><tr><th scope="row" dir="auto">18 to 39</th><td class="num">1,620</td><td class="num">25.7%</td></tr><tr><th scope="row" dir="auto">40 to 64</th><td class="num">1,390</td><td class="num">22.1%</td></tr><tr><th scope="row" dir="auto">65 and over</th><td class="num">900</td><td class="num">14.3%</td></tr></tbody></table></section>
+<section class="ig-tb"><h3 dir="auto">The year in four steps</h3><ol><li dir="auto">March: <strong>Children&#39;s corner opens</strong>. New low shelves and a reading rug.</li><li dir="auto">June: <strong>Summer reading challenge starts</strong></li><li dir="auto">September: <strong>Evening hours extended</strong></li><li dir="auto">November: <strong>Book swap weekend</strong>. Bring one, take one.</li></ol></section><p dir="auto">Source: Fictional data, invented for this example. Northgate does not exist.</p></section>
+<script>(function(){function over(m){return m.scrollHeight>m.clientHeight+2||m.scrollWidth>m.clientWidth+2}
+function fit(){var bad=0;document.querySelectorAll('.ig[data-fixed]').forEach(function(c){var m=c.querySelector('.ig-main');var s=1;c.style.setProperty('--s','1');while(m&&over(m)&&s>0.5){s=Math.round((s-0.02)*100)/100;c.style.setProperty('--s',String(s));}c.setAttribute('data-scale',String(s));if(m&&over(m))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

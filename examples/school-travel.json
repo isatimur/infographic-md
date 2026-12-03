@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/infographic-md.schema.json",
+  "title": "How Alder Hill gets to school",
+  "kicker": "Pupil travel survey · fictional",
+  "subtitle": "Ten pupils, three ways to arrive.",
+  "source": "Fictional data, invented for this example. Alder Hill School does not exist.",
+  "footer": "Alder Hill School · example.com/alderhill",
+  "theme": "isotype",
+  "format": "a4",
+  "lang": "en",
+  "blocks": [
+    { "type": "bigNumber", "value": 480, "label": "pupils on the register" },
+    { "type": "isotype", "n": 5, "of": 10, "icon": "bus", "label": "pupils take the bus" },
+    { "type": "isotype", "n": 3, "of": 10, "icon": "person", "label": "pupils walk" },
+    { "type": "isotype", "n": 2, "of": 10, "icon": "bike", "label": "pupils cycle" },
+    {
+      "type": "bar",
+      "title": "Average minutes to school",
+      "unit": "min",
+      "data": [
+        { "label": "Bus", "value": 22 },
+        { "label": "Walk", "value": 14 },
+        { "label": "Bike", "value": 11 }
+      ]
+    }
+  ]
+}
