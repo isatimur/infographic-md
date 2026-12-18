@@ -132,3 +132,15 @@ Tell the user the output paths, the theme and the format, the source line you us
 - **Text looks small.** Too many blocks, so the type shrank to fit. Cut blocks or use `--format long`.
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
 - **A bar chart looks flat.** Bars always start at zero. That is on purpose: it keeps the lengths honest. For a line chart a `yMin` moves the axis, and the page says so.
+
+## Related skills
+
+When the job grows past infographic-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/infographic-md.
+
+- `sciposter-md`, when the numbers are research results for a poster: `/plugin install sciposter-md@artifacts`
+- `whitepaper-md`, when the chart goes into a whitepaper: `/plugin install whitepaper-md@artifacts`
+- `newsletter-md`, when the chart goes into a newsletter: `/plugin install newsletter-md@artifacts`
+
+From other collections:
+
+- `motion-graphics` from heygen-com/hyperframes, when the chart needs to move, as a video: `npx skills add heygen-com/hyperframes --skill motion-graphics`
